@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contact - Butter Bloom</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <header>
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you</p>
+            
+        </header>
+        <main>
+            <h2> Our Details</h2>
+            <p><b>Address:</b> Kirtipur</p>
+            <p><b>Phone:</b> +977 984567890</p>
+            <p><b>Email:</b><a href="mailto:butterbloom@gmail.com>butterbloom@gmail.com</a></p>
+            <p><b>Hours:</b>Mon-Sat 6:30AM-7PM |Sun 7AM-2PM </p>
+            <h2>Send Message</h2>
+            <input id="name" placeholder="Your Name"><br><br>
+            <input id="email" placeholder="Email"><br><br>
+            <select id="subject">
+                <option value=""> Choose Subject</option>
+                <option>Order</option>
+                <option> Question</option>
+
+            </select><br><br>
+            <textarea id="message" placeholder="Your message"></textarea><br><br>
+            <button onclick="check()">Send</button>
+            <p id="msg"></p>
+
+
+        </main>
+        <footer>
+            <p>Butter Bloom | Kirtipur</p>
+
+        </footer>
+        <script>
+            function check(){
+                let name=document.getElementsById("name").value;
+                  let email=document.getElementsById("email").value;
+                    let msg=document.getElementsById("message").value;
+               if(name== ""|| email==""|| msg.length<10){
+                document.getElementsById("msg").innerText="X Fill Properly!";
+               }
+               else{
+                document.getElementById("msg").innerText="OK Message sent!";
+               }
+               }
+               
+
+            
+        </script>
+    </body>
+</html>

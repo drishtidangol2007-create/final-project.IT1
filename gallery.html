@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <tilte>Gallery - Butter Bloom</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <header>
+            <main>
+                <div class="galley">
+                    
+                    <img src="cupcakes.jpg" width="250" border="5">
+                    
+                    <img src=" baguette.jpg" width="250" border="5">
+                <img src=" vanilla1.jpg" width="250" border="5">
+                <img src=" cookie.jpg" width="250" border="5">
+                <img src=" tartt.jpg" width="250" border="5"> 
+                <img src="cheesecake1.jpg" width="250" border="5"> 
+
+                </div>
+                <p>Send your photos:
+                    <a href="mailto:photos@butterbloom@gmail.com">butterbloom@gmail.com</a>
+                    </p>
+                    </main>
+                    <div id="lightbox" onclick="closeImg()">
+                        <img id="bigImg">
+                    </div>
+                    <footer>
+                        <p>Butter Bloom | Kirtipur</p>
+                        <p>&copy; 2026</p>
+                    </footer>
+                    <script>
+                        function openImg(src) {
+                            ocument.getElementById("bigImg").src = src;
+                      document.getElementById("lightbox").style.display = "flex";
+}
+
+                function closeImg() {
+             document.getElementById("lightbox").style.display = "none";
+}
+                        }
+                    </script>
+                </p>
+            </main>
+        </header>
+    </body>
+</html>
